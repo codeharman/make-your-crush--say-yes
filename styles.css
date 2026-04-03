@@ -24,11 +24,11 @@ main {
   margin: 0;
 }
 
-.container {
+#container {
   max-width: 300px;
   background-color: white;
   margin: .1rem;
-  padding: 2em 2em;
+  padding: 2.4em 2em;
   border-radius: 2rem;
   border: .1rem dashed var(--border-clr);
   box-shadow: 0rem 0.2rem 0.3rem var(--shadow-clr);
@@ -61,27 +61,28 @@ em {
 }
 
 button {
-  padding: 1.2rem 2.2rem;
-  margin-right: .2rem;
+  padding: 1rem 2rem;
+  margin-right: .4rem;
   background: white;
   border: .1rem solid var(--border-clr);
   border-radius: 1.2rem;
   font-family: inherit;
   font-weight: 800;
+  font-size: 1.3rem;
 }
 
-.yes {
+#yes {
   background: var(--accent-clr);
   color: white;
 }
 
-.yes:hover {
+#yes:hover {
   background: #f75085;
   border-color: #1c1c1c;
   cursor: pointer;
 }
 
-.no:hover {
+#no:hover {
   background: rgb(247, 247, 247);
   border-color: #1c1c1c;
   cursor: pointer;
