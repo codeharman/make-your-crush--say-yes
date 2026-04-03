@@ -2,8 +2,14 @@ const yes = document.getElementById('yes');
 const no = document.getElementById('no');
 const header = document.getElementById('header')
 const ctn = document.getElementById('container')
+const jsConfetti = new JSConfetti()
 
 yes.addEventListener('click', () => {
+
+  jsConfetti.addConfetti({
+    emoji: ['🌈', '⚡️', '💥', '✨', '💫', '🌸'],
+  });
+  
   ctn.innerHTML = `
     <h1>Yay! 🎉</h1>
     <h1 id="header">You made <em>my day ❤️</em></h1>
