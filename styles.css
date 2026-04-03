@@ -1,0 +1,96 @@
+*, *::after, *::before {
+  box-sizing: border-box;
+}
+
+:root {
+  --main-bg-color: #FCE9EF;
+  --accent-clr: #DE215D;
+  --shadow-clr: #F2A6BE;
+  --border-clr: #E44E7D;
+}
+
+body {
+  font-family: Helvetica, sans-serif;
+  background: var(--main-bg-color);
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  height: 100vh;
+}
+
+main {
+  margin: 0;
+}
+
+.container {
+  max-width: 300px;
+  background-color: white;
+  margin: .1rem;
+  padding: 2em 2em;
+  border-radius: 2rem;
+  border: .1rem dashed var(--border-clr);
+  box-shadow: 0rem 0.2rem 0.3rem var(--shadow-clr);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+#heart {
+  width: 4rem;
+  margin-bottom: .7em;
+}
+
+img {
+  margin: 0;
+  width: 4rem;
+}
+
+p {
+  margin: 0;
+  font-size: 1.4rem;
+}
+
+h1 {
+  font-size: 1.5rem;
+}
+
+em {
+  color: var(--accent-clr);
+}
+
+button {
+  padding: 1.2rem 2.2rem;
+  margin-right: .2rem;
+  background: white;
+  border: .1rem solid var(--border-clr);
+  border-radius: 1.2rem;
+  font-family: inherit;
+  font-weight: 800;
+}
+
+.yes {
+  background: var(--accent-clr);
+  color: white;
+}
+
+.yes:hover {
+  background: #f75085;
+  border-color: #1c1c1c;
+  cursor: pointer;
+}
+
+.no:hover {
+  background: rgb(247, 247, 247);
+  border-color: #1c1c1c;
+  cursor: pointer;
+}
+
+#code {
+  margin-top: 1.2rem;
+}
+
+a {
+  color: var(--accent-clr);
+}
